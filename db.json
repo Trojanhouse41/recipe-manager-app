@@ -1,0 +1,37 @@
+{
+  "recipes": [
+    {
+      "title": "nyama choma",
+      "category": "dinner",
+      "ingredients": "2 lbs beef or goat meat,1 tbsp fresh ginger,4 cloves garlic,1 lemon,1 onion,1 tbsp smoked paprika,1 tsp black pepper,salt,1 tsp cayenne pepper",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80",
+      "prepTime": "30",
+      "cookTime": "45",
+      "instructions": "1. Combine garlic, ginger, lemon juice, paprika, salt, and pepper into a marinade paste.\n\n2. Rub the marinade all over the meat thoroughly. Let it marinate for at least 2 hours or overnight in the refrigerator.\n\n3. Optional: Simmer meat with ½ cup water for 30 minutes until tender.\n\n4. Preheat grill to medium-high heat (charcoal is traditional).\n\n5. Grill the marinated meat for 15-20 minutes, turning occasionally until cooked through and nicely charred.\n\n6. Serve hot with Kachumbari (tomato and onion salad) on the side.\n\n7. Traditionally eaten with your hands!",
+      "id": "1324526d-b9d5-41e8-ba43-cf4b0fe3c6f0",
+      "isFavorite": true
+    },
+    {
+      "title": "chocolate lava cake",
+      "category": "dessert ",
+      "ingredients": "100g dark chocolate,100g butter,2 eggs,2 egg yolks,50g sugar,30g flour,butter for greasing,cocoa powder for dusting",
+      "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=800&q=80",
+      "prepTime": "15",
+      "cookTime": "11",
+      "instructions": "1. Preheat oven to 400°F (200°C). Grease 4 ramekins with butter and dust with cocoa powder.\n\n2. Melt chocolate and butter together in a double boiler or microwave.\n\n3. In a bowl, whisk eggs, egg yolks, and sugar until pale and thick.\n\n4. Fold melted chocolate into egg mixture.\n\n5. Gently fold in flour until just combined.\n\n6. Divide batter among ramekins.\n\n7. Bake for 10-12 minutes (edges should be firm but center soft).\n\n8. Let cool 1 minute, then invert onto plates.\n\n9. Serve immediately with vanilla ice cream - the center should be molten!",
+      "id": "3b19cf22-48a6-40a5-8042-17c24f263776",
+      "isFavorite": false
+    },
+    {
+      "title": "avocado toast with egg ",
+      "category": "breakfast",
+      "ingredients": "2 slices bread,1 ripe avocado,2 eggs,0.5 lemon,salt,pepper,red pepper flakes,olive oil",
+      "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&q=80",
+      "prepTime": "5",
+      "cookTime": "8",
+      "instructions": "1. Toast the bread slices until golden.\n2. Cut avocado in half, remove pit, and scoop into a bowl.\n3. Mash avocado with lemon juice, salt, and pepper.\n4. Fry or poach eggs to your preference.\n5. Spread mashed avocado generously on toast.\n6. Top with cooked egg.\n7. Sprinkle with red pepper flakes and drizzle olive oil.\n8. Serve immediately while warm!",
+      "id": "205475b5-696d-4d37-ace6-48cf327f85ee",
+      "isFavorite": false
+    }
+  ]
+}
