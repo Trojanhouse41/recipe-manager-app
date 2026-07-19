@@ -50,11 +50,19 @@ screenshots
 
 <img width="1793" height="765" alt="image" src="https://github.com/user-attachments/assets/27a7ba48-ccc6-4c45-b13d-9a40eb8592b6" />
 
+
+
 <img width="1535" height="744" alt="image" src="https://github.com/user-attachments/assets/3535e0c0-9f19-41e9-923e-945f3ac4ad7e" />
+
+
 
 <img width="797" height="404" alt="image" src="https://github.com/user-attachments/assets/52ae0ba9-87af-4646-91a1-737137eb1966" />
 
+
+
 <img width="747" height="432" alt="image" src="https://github.com/user-attachments/assets/17557563-7314-4d90-b580-f34baaedf532" />
+
+
 
 <img width="476" height="420" alt="image" src="https://github.com/user-attachments/assets/2a7fe941-0d80-4926-b2e7-f1394866301d" />
 
